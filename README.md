@@ -80,7 +80,6 @@ php artisan serve
 * Pasangan Engagement
 * Calon Pengantin
 * Keluarga
-* UMKM
 * Masyarakat umum yang membutuhkan jasa fotografi
 
 ## Tujuan
