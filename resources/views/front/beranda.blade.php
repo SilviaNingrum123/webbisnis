@@ -29,7 +29,7 @@
 						<!-- Welcome Text -->
 						<div class="col-12 col-lg-8 col-xl-6">
 							<div class="welcome-text">
-								<h2 data-animation="bounceInDown" data-delay="400ms">Hello, <br>I'm Dhimas Rifqi Junio</h2>
+								<h2 data-animation="bounceInDown" data-delay="400ms">Hello, <br>I'm Retno Silvia</h2>
 								<p data-animation="bounceInDown" data-delay="200ms">I photograph very instinctively. I see how it is taken like that. I do not follow certain styles, philosophies or teachers.</p>
 								<div class="hero-btn-group" data-animation="bounceInDown" data-delay="100ms">
 									<a href="{{ route('order') }}" class="btn alime-btn mb-3 mb-sm-0 mr-4">Order Now</a>

@@ -129,14 +129,14 @@
 						<div class="copywrite-text">
 							<p>
 								Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved by
-								<a href="#" target="_blank">Retno Silvia</a>
+								<a href="https://wa.me/6285726397650" target="_blank">Retno Silvia</a>
 							</p>
 						</div>
 						<!-- Social Info -->
 						<div class="social-info">
-							<a href="https://www.instagram.com/dhimasrifqijunio/" target="_blank"><i class="ti-instagram" aria-hidden="true"></i></a>
-							<a href="https://wa.me/6281511522782" target="_blank"><i class="ti-mobile" aria-hidden="true"></i></a>
-							<a href="mailto:dhimasrifqijunio@gmail.com"><i class="ti-email" aria-hidden="true"></i></a>
+							<a href="#" target="_blank"><i class="ti-instagram" aria-hidden="true"></i></a>
+							<a href="https://wa.me/6285726397650" target="_blank"><i class="ti-mobile" aria-hidden="true"></i></a>
+							<a href="mailto:silvi83004@gmail.com"><i class="ti-email" aria-hidden="true"></i></a>
 						</div>
 					</div>
 				</div>
