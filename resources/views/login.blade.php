@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Dhimas Rifqi</title>
+	<title>Retno Silvia</title>
 	<link rel="shortcut icon" href="{{ asset('dist/img/favicon.png') }}">
 
 	<!-- Google Font: Source Sans Pro -->
